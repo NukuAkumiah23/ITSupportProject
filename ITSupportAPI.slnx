@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ITSupportAPI.Tests/ITSupportAPI.Tests.csproj" />
+  <Project Path="ITSupportAPI/ITSupportAPI.csproj" />
+</Solution>

@@ -1,0 +1,33 @@
+@ITSupportAPI_HostAddress = http://localhost:5071
+
+### Health Check
+GET {{ITSupportAPI_HostAddress}}/health
+
+### Get All Tickets
+GET {{ITSupportAPI_HostAddress}}/api/tickets
+
+### Create Ticket
+POST {{ITSupportAPI_HostAddress}}/api/tickets
+Content-Type: application/json
+
+{
+    "title": "Laptop is not starting",
+    "description": "My office laptop does not power on.",
+    "category": 1,
+    "priority": 3,
+    "requesterEmail": "staff@example.com"
+}
+
+### Get Ticket by ID
+GET {{ITSupportAPI_HostAddress}}/api/tickets/69f519be-5307-4b21-9c8a-491a68e6968b
+
+### Filter Tickets
+GET {{ITSupportAPI_HostAddress}}/api/tickets?status=Open&priority=High
+
+### Update Ticket Status
+PATCH {{ITSupportAPI_HostAddress}}/api/tickets/69f519be-5307-4b21-9c8a-491a68e6968b/status
+Content-Type: application/json
+
+{
+    "status": 2
+}

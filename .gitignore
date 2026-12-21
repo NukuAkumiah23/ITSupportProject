@@ -1,0 +1,10 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.user
+*.suo
+TestResults/
+*.log
+.DS_Store
+Thumbs.db
